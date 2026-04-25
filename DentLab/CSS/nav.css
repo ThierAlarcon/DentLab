@@ -1,0 +1,44 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+}
+
+#logo__image {
+    width: 72px;
+    height: auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    margin-right: 24px;
+    font-family: var(--texto);
+    font-weight: 500;
+
+}
+
+span {
+    color: var(--texto-logo-cor);
+}
+
+.login {
+    background-color: var(--cor-botao);
+    color: var(--cor-branco);
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.menu {
+    display: flex;
+}
+

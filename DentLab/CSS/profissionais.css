@@ -1,0 +1,19 @@
+.profissionais {
+    display: flex;
+    background-color: var(--cor-fundo-section-profissional);
+    margin: 48px;
+}
+
+.img__profissional {
+    width: 400px;
+    height: auto;
+}
+
+.hgroup__profissional {
+    width: 600px;
+    margin: auto;
+}
+
+.hgroup__profissional h1 {
+    margin-bottom: 4rem;
+}
